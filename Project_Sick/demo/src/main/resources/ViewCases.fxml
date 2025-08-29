@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="ViewCasesController" spacing="10" alignment="CENTER">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Search section -->
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Search by Name:"/>
+        <TextField fx:id="searchField" promptText="Enter student name"/>
+        <Button text="Search" onAction="#handleSearch"/>
+    </HBox>
+
+    <!-- Cases list -->
+    <TableView fx:id="casesTableView" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="Student ID" fx:id="studentIdColumn"/>
+            <TableColumn text="Name" fx:id="nameColumn"/>
+            <TableColumn text="Class" fx:id="classColumn"/>
+            <TableColumn text="Sickness" fx:id="sicknessColumn"/>
+            <TableColumn text="Date Reported" fx:id="dateReportedColumn"/>
+        </columns>
+    </TableView>
+
+    <!-- Buttons -->
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Add New Case" onAction="#handleAddNewCase"/>
+        <Button text="Back" onAction="#handleBack"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="AddNewCaseController" spacing="10" alignment="CENTER">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Search section -->
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Student ID:"/>
+        <TextField fx:id="studentIdField" promptText="Enter Student ID"/>
+        <Button text="Search" onAction="#handleSearch"/>
+    </HBox>
+
+    <!-- Student details section (initially hidden, shown after search) -->
+    <VBox fx:id="studentDetailsBox" visible="false" spacing="5">
+        <Label text="Student Details:"/>
+        <Label fx:id="studentNameLabel"/>
+        <Label fx:id="classLabel"/>
+        <Label fx:id="currentStatusLabel"/>
+    </VBox>
+
+    <!-- Sickness input section -->
+    <VBox spacing="5">
+        <Label text="Sickness:"/>
+        <TextField fx:id="sicknessField" promptText="Enter sickness"/>
+    </VBox>
+
+    <!-- Buttons -->
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Confirm" onAction="#handleConfirm"/>
+        <Button text="Back" onAction="#handleBack"/>
+    </HBox>
+</VBox>
